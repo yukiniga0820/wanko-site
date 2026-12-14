@@ -97,12 +97,9 @@ footer{text-align:center;font:500 12px "Plus Jakarta Sans",sans-serif;color:var(
 // ① url にInstagramの投稿URL（https://www.instagram.com/p/〇〇/）を入れると、Instagram公式の埋め込み（写真＋投稿文）で表示します。
 // ② url が空のときは、img（写真のパス）と text（投稿文）と date で、このサイトのカードとして表示します。
 const POSTS=[
-{url:'',img:'images/golf/01.jpg',date:'2024.11.03',text:'ここに投稿文が入ります。今日のラウンドの記録やひとことなど。#ゴルフ #サンプル'},
-{url:'',img:'images/golf/02.jpg',date:'2024.10.20',text:'ここに投稿文が入ります。今日のラウンドの記録やひとことなど。#ゴルフ #サンプル'},
-{url:'',img:'images/golf/03.jpg',date:'2024.10.05',text:'ここに投稿文が入ります。今日のラウンドの記録やひとことなど。#ゴルフ #サンプル'},
-{url:'',img:'images/golf/04.jpg',date:'2024.09.14',text:'ここに投稿文が入ります。今日のラウンドの記録やひとことなど。#ゴルフ #サンプル'},
-{url:'',img:'images/golf/05.jpg',date:'2024.08.30',text:'ここに投稿文が入ります。今日のラウンドの記録やひとことなど。#ゴルフ #サンプル'},
-{url:'',img:'images/golf/06.jpg',date:'2024.08.12',text:'ここに投稿文が入ります。今日のラウンドの記録やひとことなど。#ゴルフ #サンプル'}
+{url:'https://www.instagram.com/p/CtCtsHUBPdR/'},
+{url:'https://www.instagram.com/p/CtAM-oVBFKA/'},
+{url:'https://www.instagram.com/p/Cs94Mu2P53S/'}
 ];
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const ig=document.getElementById('ig');let needEmbed=false;
