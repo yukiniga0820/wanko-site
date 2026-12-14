@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>実績｜崔智安</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 余白たっぷりの白、軽やかで自信のある個人サイト
+   IDEA: ラベルテープ。名前や肩書きを色テープに印字して貼ったような見出し
+   PICTURE: 白地に大きな名前のテープ、下を流れる肩書きのテロップ、右下に「つくる ― ひろげる」
+   COLOUR and TYPE: 白、墨 #262626、テープはネイビー #2b3f6b と ローズ #d98880、淡い空色 #a8c3df。Plus Jakarta Sans + Zen Kaku Gothic New
+   LAYOUT: 全画面ヒーロー＋テロップ → 中央寄せのメッセージ → 色面の実績タイル → 受賞の細い表 → 散らばる色片とプロフィール → リンク */
+:root{--ink:#262626;--sub:#777;--navy:#2b3f6b;--rose:#d98880;--sky:#a8c3df;--line:#e8e8e8;--soft:#f6f6f6;--t:var(--navy)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:500 15px/2 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.en{font-family:"Plus Jakarta Sans",sans-serif}
+.tape{display:inline-block;background:var(--t);color:#fff;padding:0 .28em;line-height:1.18;transition:background .6s}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;padding:48px max(5vw,16px) 0;overflow:hidden}
+.hero::before{content:"";position:absolute;left:0;top:0;bottom:0;width:15%;background:var(--soft)}
+.top{position:relative;display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.ttl .s{font:800 clamp(15px,1.8vw,22px) "Plus Jakarta Sans",sans-serif}
+.ttl .b{font:500 clamp(38px,8.6vw,108px) "Zen Kaku Gothic New",sans-serif;margin:0 0 0 clamp(12px,4vw,48px);letter-spacing:.02em;white-space:nowrap}
+.ttl .o{display:inline-block;background:#fff;font:700 clamp(16px,1.8vw,22px) "Plus Jakarta Sans",sans-serif;padding:2px 8px;margin-top:14px}
+.cta{font:800 13px "Plus Jakarta Sans",sans-serif;letter-spacing:.06em;text-decoration:none;padding:10px 4px}
+.sw{position:relative;margin-top:auto;align-self:flex-end;text-align:right;padding-bottom:clamp(36px,6vw,64px)}
+.sw .tape{font-weight:700}
+.sw .a{font-size:clamp(15px,1.6vw,19px)}
+.sw .z{font-size:clamp(30px,4vw,48px);display:block;margin-top:0}
+.sw .z i{font-style:normal;opacity:.45;transition:opacity .4s}.sw .z i.on{opacity:1}
+.tick{position:relative;margin:0 calc(-1*max(5vw,16px));background:var(--t);color:#fff;overflow:hidden;white-space:nowrap;transition:background .6s}
+.tick div{display:inline-flex;gap:28px;padding:10px 0;font-weight:700;font-size:14px;animation:mq 38s linear infinite}
+.tick span::before{content:"—";margin-right:28px;opacity:.6}
+@keyframes mq{to{transform:translateX(-50%)}}
+nav.bar{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+nav.bar b{font:700 15px "Plus Jakarta Sans",sans-serif}
+nav.bar div{display:flex;gap:20px;align-items:center;font-size:13px;font-weight:700}
+nav.bar a{text-decoration:none}
+nav.bar .c{background:var(--t);color:#fff;padding:6px 12px;transition:background .6s}
+.band{padding:clamp(80px,12vw,160px) max(5vw,16px)}
+.msg{max-width:30em;margin:0 auto;font-size:clamp(15px,1.6vw,17px);font-weight:700;line-height:2.2}
+.msg p{margin:0 0 2.2em}
+.msg mark{background:linear-gradient(transparent 55%,rgba(168,195,223,.55) 55%);color:inherit}
+.msg .tape{font-size:inherit}
+.note{font-size:12px;color:var(--sub);font-weight:500;text-align:center;margin-top:-1em}
+.fill{min-height:62vh;display:grid;place-items:center;text-align:center;color:#fff;background:var(--navy)}
+.fill small{display:block;font-size:12px;opacity:.85}
+.fill b{display:block;font:700 clamp(32px,4.6vw,52px)/1.1 "Plus Jakarta Sans",sans-serif;margin-top:16px}
+.fill span{font-size:13px}
+.fill.r{background:var(--rose)}
+h2{font:700 clamp(32px,4vw,46px)/1 "Plus Jakarta Sans",sans-serif;margin:0 0 6px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+h2 small{font:700 14px "Zen Kaku Gothic New",sans-serif}
+.wrap{max-width:900px;margin:0 auto}
+.filter{background:#fff;box-shadow:0 0 0 1px var(--line);padding:22px 26px;margin:20px 0 44px;display:grid;gap:14px}
+.filter em{font-style:normal;background:var(--ink);color:#fff;font-size:11px;padding:2px 8px;margin-right:10px}
+.filter span{font-size:13px;font-weight:700;margin-right:14px;white-space:nowrap}
+.pj{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));max-width:1240px;margin:0 auto}
+.pj div{aspect-ratio:1;color:#fff;padding:16px;display:flex;flex-direction:column;justify-content:flex-end;font-weight:700;font-size:14px;line-height:1.5;position:relative}
+.pj div small{font:700 11px "Plus Jakarta Sans",sans-serif;opacity:.8}
+.pj div::after{content:"▶";position:absolute;right:10px;top:8px;font-size:9px;opacity:.6}
+.aw{background:var(--soft)}
+.tbl{background:#fff;padding:20px 28px;margin-top:20px}
+.tbl div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.tbl div:last-child{border:0}
+.tbl span{color:var(--sub);font-size:12px}
+.pf{position:relative;overflow:hidden}
+.pf .wrap{max-width:30em;position:relative;z-index:1}
+.pf p{font-weight:700;line-height:2.2;margin:0 0 2em}
+.bits i{position:absolute;display:block}
+.links .box{background:var(--soft);padding:clamp(28px,5vw,56px)}
+.links h3{font:700 18px "Plus Jakarta Sans",sans-serif;margin:0 0 12px}
+.lk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.lk a{display:flex;justify-content:space-between;align-items:center;min-height:84px;padding:0 26px;text-decoration:none;font-weight:700;color:#fff;background:var(--navy)}
+.lk a+a{background:var(--rose)}
+.lk a::after{content:"▶";font-size:11px}
+footer{text-align:center;font:500 12px "Plus Jakarta Sans",sans-serif;color:var(--sub);padding:0 0 40px}
+@media(max-width:760px){.pj{grid-template-columns:repeat(2,minmax(0,1fr))}.lk{grid-template-columns:minmax(0,1fr)}.bits i{opacity:.3}.tbl div{grid-template-columns:minmax(0,1fr);gap:0}nav.bar div a:not(.c){display:none}.hero::before{width:8%}.top .cta{display:none}}
+@media(prefers-reduced-motion:reduce){.tick div{animation:none}}
+.wh{padding:48px max(5vw,16px) clamp(40px,6vw,72px);position:relative}
+.wh::before{content:"";position:absolute;left:0;top:0;bottom:0;width:15%;background:var(--soft);z-index:-1}
+.wh .big{font:700 clamp(48px,8vw,96px) "Plus Jakarta Sans",sans-serif;margin-left:clamp(12px,4vw,48px)}
+.wh p{max-width:34em;margin:22px 0 0;font-weight:700}
+.fb{display:flex;flex-wrap:wrap;gap:8px;max-width:1240px;margin:0 auto 18px}
+.fb button{font:700 13px "Zen Kaku Gothic New",sans-serif;min-height:40px;padding:0 16px;border:1px solid var(--ink);background:#fff;color:var(--ink);cursor:pointer}
+.fb button[aria-pressed=true]{background:var(--ink);color:#fff}
+.fb button:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.pj div[hidden]{display:none}
+.back{display:inline-block;margin-top:40px;font-weight:700;text-decoration:none;border-bottom:1px solid}
+</style>
+</head>
+<body>
+<header class="wh">
+ <div><span class="tape s">CHOI JIAN</span></div>
+ <div><span class="tape big">Works</span></div>
+ <p>映像を「つくる」仕事と、事業を「ひろげる」仕事。これまでの実績をまとめました。</p>
+</header>
+<nav class="bar"><b><a href="index.html">CHOI JIAN</a></b><div><a href="index.html">トップ</a><a href="index.html#profile">プロフィール</a><a class="c" href="index.html#links">CONTACT</a></div></nav>
+<section class="band" style="padding-top:clamp(40px,6vw,72px)">
+ <div class="fb" role="group" aria-label="絞り込み">
+  <button data-f="all" aria-pressed="true">すべて</button><button data-f="つくる" aria-pressed="false">つくる</button><button data-f="ひろげる" aria-pressed="false">ひろげる</button>
+ </div>
+ <div class="pj" id="pj"></div>
+ <div style="max-width:1240px;margin:0 auto"><a class="back" href="index.html">← トップへ戻る</a></div>
+</section>
+<footer>© CHOI JIAN</footer>
+<script>
+{
+const PJ=[['#2b3f6b','つくる','テレビ番組制作'],['#a8c3df','つくる','企業CM'],['#d98880','つくる','アーティストPV'],['#5d7a5f','つくる','ショートムービー'],
+ ['#c9a96e','ひろげる','GROVE株式会社 設立'],['#3d6e9e','ひろげる','SNOW Japan 立ち上げ'],['#8c4a3c','ひろげる','SNOW顔認識スタンプ'],['#7b8da3','ひろげる','インフルエンサー マーケティング'],
+ ['#b5565a','ひろげる','アプリストア 1位 ×7'],['#4a4a4a','ひろげる','1億ダウンロード'],['#9aa88a','ひろげる','大学・企業での講演'],['#d4b8b0','つくる','クリエイター育成']];
+const g=document.getElementById('pj');
+g.innerHTML=PJ.map(p=>'<div data-c="'+p[1]+'" style="background:'+p[0]+'"><small>'+p[1]+'</small>'+p[2]+'</div>').join('');
+document.querySelector('.fb').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ document.querySelectorAll('.fb button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+ g.querySelectorAll('div').forEach(d=>d.hidden=b.dataset.f!=='all'&&d.dataset.c!==b.dataset.f)});
+}
+</script>
+</body>
+</html>
